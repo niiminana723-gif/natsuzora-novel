@@ -1,0 +1,5 @@
+{
+  "name": "Natsuzora: Lingering Scent",
+  "description": "A Vocaloid-style kinetic rhythm novel generator. Input a YouTube URL, and let Gemini generate a poetic visual experience synchronized to your interaction.",
+  "requestFramePermissions": []
+}
